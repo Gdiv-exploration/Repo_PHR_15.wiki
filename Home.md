@@ -84,6 +84,11 @@
 |2.The device pick the medicine and place it on the conveyor belt.|
 |3.The device should be automatic .|
 
+|Problem definition version1.3|
+|---|
+|Design a device which helps in bringing the medicine from rack to billing section which is safe ,affordable ,easy to operate and it should be portable .The device will start automatically working by pressing the start button and by pressing the start button the device pick the medicine from the rack and place it on the conveyor belt and this process helps in time saving.|
+
+
 
 
 
