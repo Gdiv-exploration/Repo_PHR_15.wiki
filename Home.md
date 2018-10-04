@@ -67,4 +67,12 @@
 |---|
 |Design a device which helps in bringing the medicine from rack to billing section which is safe ,affordable ,easy to operate and it should be portable.|
 
+|1.3 Identify constraints|
+|---|
+|1. Cost of device should not exceed 4500 .|
+|2. The size of device should not exceed more than 30*40 cm sq.|
+|3.Weight of device should not exceed more than 2kg.|
+|4.The device should work 10 hours continuesly.|
+
+
 
