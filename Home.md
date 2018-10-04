@@ -44,3 +44,8 @@
 
 |1.2 Prioritize the identified design objectives.|
 |----|
+|Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)|
+
+|Objective|Easy to operate|Safety|Affordable|Portable|Score|
+|---|---|---|---|---|---|
+|Easy to operate|****|0|0|1|1| 
