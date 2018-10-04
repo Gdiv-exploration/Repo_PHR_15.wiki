@@ -27,3 +27,5 @@
 |----|----|
 |1.Based on the cost of devices in market.|Cost of device should be below 4500 only.|
 |2.Based on working time of other devices.|User can operate by sitting in one place.|
+|3.Based on size and shape of other devices.|The device should be user friendly.|
+|4.Based on weight of the device.|The device should be portable.|
