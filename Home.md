@@ -11,3 +11,19 @@
 |1.	How many average customers the device can serve every day?|
 |2.	How many maximum time a device should work in a day?|
 |3.	How much the device can cost?|**Establish client’s objectives**|
+|4.     Do you have any electrical supply in your shop ?|
+|5.	What are the other features expected?|
+|6.	How much amount you can spend on the device?|
+|7.	What type of size and width device should be made?|**Identify constraints**|
+|8.	Do you need the device should made up of fibre or steel?|
+|9.	How much weight the device can be able to handle?|
+|10.    Do you need any device in your device to identify date bar medicines?|**Establish functions**|
+|11.    Do you want device to display cost and generate bill?|
+
+|Obtain the information through basic survey and customer interaction and arrive  at requirements.|
+|----|
+
+|Observation and from Lit.Survey|Requirements|
+|----|----|
+|1.Based on the cost of devices in market.|Cost of device should be below 4500 only.|
+|2.Based on working time of other devices.|User can operate by sitting in one place.|
