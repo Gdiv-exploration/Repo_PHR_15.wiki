@@ -1,6 +1,6 @@
 # Problem Definition  
 
-1.Designers:Akash , Mahesh , Payal , Abhishek.
+1.Designers:Akash , MaheshKumar , Payal , Abhishek.
 
 2.Clients: Doddesh M Sir.
 
