@@ -29,3 +29,18 @@
 |2.Based on working time of other devices.|User can operate by sitting in one place.|
 |3.Based on size and shape of other devices.|The device should be user friendly.|
 |4.Based on weight of the device.|The device should be portable.|
+
+|1.1 Identify client's objectives|
+|---|
+|Step 1:Prepare a list of design objectives|
+
+|SL.NO|Objectives|
+|---|---|
+|1.|Device must be safe.|
+|2.|The device must be user friendly and eco friendly.|
+|3.|The device must be affordable.|
+|4.|The device should be portable.|
+|5.|The device size should not exceed more than 30*40 sq.cm.|
+
+|1.2 Prioritize the identified design objectives.|
+|----|
