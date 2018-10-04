@@ -74,5 +74,16 @@
 |3.Weight of device should not exceed more than 2kg.|
 |4.The device should work 10 hours continuesly.|
 
+|Problem definition version1.2|
+|---|
+|Design a device which helps in bringing the medicine from rack to billing section which is safe ,affordable ,easy to operate and it should be portable device cost should not exceed more than 4500.Weight of device should not exceed 2kg and size should not exceed more than 30*40 sq cm and it should work continues for 10 hrs a day.|
+
+|1.2  Identify functions.|
+|---|
+|1.By pressing the start button device starts working.|
+|2.The device pick the medicine and place it on the conveyor belt.|
+|3.The device should be automatic .|
+
+
 
 
