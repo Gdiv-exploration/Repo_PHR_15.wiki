@@ -48,4 +48,8 @@
 
 |Objective|Easy to operate|Safety|Affordable|Portable|Score|
 |---|---|---|---|---|---|
-|Easy to operate|****|0|0|1|1| 
+|Easy to operate|****| 0 | 0 | 1 | 1 | 
+|Safety|1|****| 1 | 1 | 3 |
+|Affordable| 1 | 0 |****| 0 | 1 |
+****|Portable| 0 | 0 | 0 |****| 0 |
+
