@@ -51,5 +51,20 @@
 |Easy to operate|****| 0 | 0 | 1 | 1 | 
 |Safety|1|****| 1 | 1 | 3 |
 |Affordable| 1 | 0 |****| 0 | 1 |
-****|Portable| 0 | 0 | 0 |****| 0 |
+|Portable| 0 | 0 | 0 |****| 0 |
+
+|Rank the objectives in order of decreasing value of importance and the list is  :|
+|---|
+|1.Safety.|
+|2.Affordable.|
+|3.Easy to operate.|
+|4.Portable.|
+
+|Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows:|
+|----| 
+
+|**Problem definition version1.1**|
+|---|
+|Design a device which helps in bringing the medicine from rack to billing section which is safe ,affordable ,easy to operate and it should be portable.|
+
 
