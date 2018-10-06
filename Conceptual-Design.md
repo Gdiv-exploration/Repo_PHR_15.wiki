@@ -6,15 +6,33 @@ List of identified functions
 4. Pick the medicine
 5. Display the cost of medicine
 ### 2.1 List the associated with each of the functions as indicated in the use case diagram
-Function1 
-1. Receives the data
-2. Moves to the respective rack
-3. Pick the medicine
-Function2
-1. Read the bar code
-2. verify weather right or wrong medicine 
-3. verify the cost
-Function3 
-1. Display the cost
-### 2.2 List the inputs ,outputs of the system and represents black box model
 
+|Function1|
+|---| 
+|1. Receives the data|
+|2. Moves to the respective rack|
+|3. Pick the medicine|
+
+|Function2|
+|---|
+|1. Read the bar code|
+|2. verify weather right or wrong medicine| 
+|3. verify the cost|
+
+|Function3|
+|---| 
+|1. Display the cost|
+### 2.2 List the inputs ,outputs of the system and represents black box model
+|Inputs|Outputs|
+|---|---|
+|1.Electricity|1.Fectching Medicine|
+|2.Data|2.Display the cost|
+
+### Task 2.4:Complete the morphological chart by exploring the others alternative means of achieving the functions
+
+|Function|Mean1|Mean2|Mean3|Mean4|
+|---|---|---|---|---|
+|1.Selection|Key board|Voice command|System|Touch screen|
+|2.Movement|On the fixed track|Chain mechanism|Through handle rod in a fixed place|On wheels|
+|3.Detection|Number system|Bar code reader|QR scanner|Light sensor|
+|4.Medicine fetching|Robotic arm|FAMA drawn|Electromagnetic system|Hook system| 
