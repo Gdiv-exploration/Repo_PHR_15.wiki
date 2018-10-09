@@ -15,9 +15,7 @@
 
 
 
-![](![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuVFmxIUjZgSF2yTD9Pjo3iUTCNp0pAZzIWV67LAOU6OGs_MT0aA))
-
-
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuVFmxIUjZgSF2yTD9Pjo3iUTCNp0pAZzIWV67LAOU6OGs_MT0aA)
 
 
 Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
