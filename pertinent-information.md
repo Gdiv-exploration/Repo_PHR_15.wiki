@@ -34,16 +34,16 @@ Fig 2. The Rowa Vmax, Automated Pharmacy Robot[2]
 |Sl.No.|Components or Parts used|Mechanism/working Principal Identified|Links|
 |---|---|---|---|
 |1.|	Sensors/electronics Motors/mechanical|	Sensing and drives the device|	https://new.abb.com/abb-ability/manufacturing/smart-sensor https://youtu.be/hE7w3jHfP4|			
-|---|---|---|---|
 |2.|	Voltage Regulator/electronics Treads and Tracks/mechanical|	Keeps the voltage constant and helps device to move|	https://youtu.be/xz-q6xCof4Uhttps://www.bridgestoneindustrial.com/connectors-in-medical-robotics/https://youtu.be/aWDAG3fz-ec|			
-3.	Connectors and Cables/electronics Bearings/mechanical	Connects to Other systems and helps to reduce friction	https://www.connectorsupplier.com/connectors-in-medical-robotics/
-https://youtu,be/aWDAG3fz-ec			
-4.	Control Systems/electronics Wheels and Shafts /motors	Controls the System and controls the device movement	https://youtu.be/52_vC8xtSU
-https://www.robotshop.com/blog/en/what-wheels-should-my robot-use-3654			
-Cost Estimation.
+|3.|	Connectors and Cables/electronics Bearings/mechanical|	Connects to Other systems and helps to reduce friction|	https://www.connectorsupplier.com/connectors-in-medical-robotics/https://youtu,be/aWDAG3fz-ec|			
+|4.|	Control Systems/electronics Wheels and Shafts /motors|	Controls the System and controls the device movement|	https://youtu.be/52_vC8xtSUhttps://www.robotshop.com/blog/en/what-wheels-should-my robot-use-3654|			
+
+## Cost Estimation.
+
 The Cost of the above mentioned products is not available in any local sites, journals, books and local shops the cost depends on size of the shop, and installation method.
 
-LIST OF COMPONENTS AND SUB COMPONENTS:
+## LIST OF COMPONENTS AND SUB COMPONENTS:
+
 Bearings
 Gear Motors
 Hardware
@@ -55,8 +55,10 @@ Voltage Regulators
 Control Systems
 Encoders and Accessories
 Batteries
-REFERENCES:
-WEBPAGES:
+
+##  REFERENCES:
+####  WEBPAGES:
+
 [1] https://youtu.be/MobGmJ-Wx0m
 
 [2]	https://youtu.be/kn2GxGJzoo4
@@ -89,9 +91,11 @@ WEBPAGES:
 
 [16]	https://www.scriptpro.com/Products/Robotic-Prescription-Dispensing-Systems/
 
-PATENTS:
-ES1115755U. It helps in dispensing and replacement of certain products, different media and systems are used such as drugs in pharmacies, being the most used at the level of automation, conventional automatic robots, acting upon receiving the information from the pharmacist, by selecting product, withdrawing and loading on a lift, to download a reception area from which the pharmaceutical product itself takes and delivers it to the customer.
-CN101786270A. The invention relates to a multi-dimensional intelligent medicine-arranging robot system, belonging to pharmacy automation and artificial intelligence and mainly solving the problems of low efficiency, artificial errors, unpublished information, and the like of manual medicine arrangement in a pharmacy. The multi-dimensional intelligent medicine-arranging robot system is characterized in that a system cabinet total solution integrates five technological assemblies, i.e. a medicine box matrix system, an intelligent integration medicine-guiding device, a central control system, a client arranging robot system is characterized in that a system cabinet total solution integrates five technological assemblies, i.e, a medicine box matrix system, an intelligent integration medicine-guiding device, a central control system, wherein medicine information is input by bar code scanning and orderly stored in the medicine box matrix system.
+###  PATENTS:
+
+1.ES1115755U. It helps in dispensing and replacement of certain products, different media and systems are used such as drugs in pharmacies, being the most used at the level of automation, conventional automatic robots, acting upon receiving the information from the pharmacist, by selecting product, withdrawing and loading on a lift, to download a reception area from which the pharmaceutical product itself takes and delivers it to the customer.
+
+2.CN101786270A. The invention relates to a multi-dimensional intelligent medicine-arranging robot system, belonging to pharmacy automation and artificial intelligence and mainly solving the problems of low efficiency, artificial errors, unpublished information, and the like of manual medicine arrangement in a pharmacy. The multi-dimensional intelligent medicine-arranging robot system is characterized in that a system cabinet total solution integrates five technological assemblies, i.e. a medicine box matrix system, an intelligent integration medicine-guiding device, a central control system, a client arranging robot system is characterized in that a system cabinet total solution integrates five technological assemblies, i.e, a medicine box matrix system, an intelligent integration medicine-guiding device, a central control system, wherein medicine information is input by bar code scanning and orderly stored in the medicine box matrix system.
 
 
 
