@@ -5,6 +5,8 @@ List of identified functions
 3. Sense the medicine
 4. Pick the medicine
 5. Display the cost of medicine
+
+![]()
 ### 2.1 List the associated with each of the functions as indicated in the use case diagram
 
 |Function1|
