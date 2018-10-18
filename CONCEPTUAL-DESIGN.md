@@ -6,7 +6,7 @@ List of identified functions
 4. Pick the medicine
 5. Display the cost of medicine
 
-![]()
+![](https://user-images.githubusercontent.com/42926679/47151122-7b773d80-d2f6-11e8-9ce9-0c580710a2c2.png)
 ### 2.1 List the associated with each of the functions as indicated in the use case diagram
 
 |Function1|
