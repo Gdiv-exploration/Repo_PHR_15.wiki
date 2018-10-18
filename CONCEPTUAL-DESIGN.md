@@ -60,3 +60,4 @@ List of identified functions
 ## Task 2.5.Ideate the solutions for the defined problem definations.
 
 ### Concept 1.
+![](https://user-images.githubusercontent.com/42926679/47154201-44595a00-d2ff-11e8-8318-9d17a6948e29.png)
