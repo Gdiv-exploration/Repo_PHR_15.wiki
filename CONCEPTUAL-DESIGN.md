@@ -6,9 +6,8 @@ List of identified functions
 4. Pick the medicine
 5. Display the cost of medicine
 
-![](https://user-images.githubusercontent.com/42926679/47151122-7b773d80-d2f6-11e8-9ce9-0c580710a2c2.png)
+### 2.1 Use case diagrams
 ### 2.1 List the associated with each of the functions as indicated in the use case diagram
-
 |Function1|
 |---| 
 |1. Receives the data|
@@ -29,6 +28,8 @@ List of identified functions
 |---|---|
 |1.Electricity|1.Fectching Medicine|
 |2.Data|2.Display the cost|
+
+![](https://user-images.githubusercontent.com/42926679/47151122-7b773d80-d2f6-11e8-9ce9-0c580710a2c2.png)
 
 ### Task 2.4:Complete the morphological chart by exploring the others alternative means of achieving the functions
 
