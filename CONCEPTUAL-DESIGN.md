@@ -34,6 +34,19 @@ List of identified functions
 
 ![](https://user-images.githubusercontent.com/42926679/47151122-7b773d80-d2f6-11e8-9ce9-0c580710a2c2.png)
 
+## 2.3 Write the glass box representation of the system in terms of functional blocks (represent the material,energy and the data interactions with different colours)
+
+|Function 1|
+|---|
+|The device has to accept the input barcode and analyse the medicine using the sensor.Read the barcode and choose correct medicine amongst all| 
+
+|Function 2|
+|---|
+|After choosing the correct medicine pick the medicine from the rack using robotic arm and place it on the collection place provided|
+
+|Function 3|
+|---|
+
 ### Task 2.4:Complete the morphological chart by exploring the others alternative means of achieving the functions
 
 |Function|Mean1|Mean2|Mean3|Mean4|
