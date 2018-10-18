@@ -8,7 +8,7 @@ List of identified functions
 
 ### 2.1 Use case diagrams
 
-
+![](https://user-images.githubusercontent.com/42926679/47152710-1245f900-d2fb-11e8-9674-37fb15a6a8f8.png)
 
 ### 2.1 List the associated with each of the functions as indicated in the use case diagram
 |Function1|
