@@ -73,11 +73,25 @@ List of identified functions
 
 ## Task 2.6.Concept selection.
 
-# 2.6.1 Assign weightage to each of the objectives.
+## 2.6.1 Assign weightage to each of the objectives.
 
 |Objectives|Weightage|
+|---|---|
 |Safety|9|
 |Affordable|8|
 |Portable|7|
 |User friendly|5|
 |Cost|6|    
+
+## 2.6.2. PUGH Chart.
+
+|Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|---|---|---|---|---|
+|Safe|-|Datum|-|-|
+|Affordable|--|Datum|-|+|
+|Portable|-|Datum|--|--|
+|User friendly|+|Datum|+|-|
+|**Cost**|-|Datum
+|**+Score|
+|**-Score|
+|**Total**|
