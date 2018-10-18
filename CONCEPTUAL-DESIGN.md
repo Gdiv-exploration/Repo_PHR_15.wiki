@@ -46,6 +46,7 @@ List of identified functions
 
 |Function 3|
 |---|
+|Then the device with the help of wheels moves on the track towards the billing section|
 
 ### Task 2.4:Complete the morphological chart by exploring the others alternative means of achieving the functions
 
