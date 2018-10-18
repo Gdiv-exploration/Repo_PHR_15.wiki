@@ -91,7 +91,10 @@ List of identified functions
 |Affordable|--|Datum|-|+|
 |Portable|-|Datum|--|--|
 |User friendly|+|Datum|+|-|
-|**Cost**|-|Datum
-|**+Score|
-|**-Score|
-|**Total**|
+|**Cost**|-|Datum|-|++|
+|**+Score|+5|Datum|+5|+20|
+|**-Score|-38|Datum|-14|-28|
+|**Total**|-33|Datum|-3|-8|
+
+| The best concept selected is **Design Concept 2**|
+|---|
