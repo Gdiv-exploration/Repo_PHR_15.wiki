@@ -66,4 +66,5 @@ List of identified functions
 ![](https://user-images.githubusercontent.com/42926679/47154523-2fc99180-d300-11e8-975d-7d49e775918e.png)
 
 ### Concept 3.
+![](https://user-images.githubusercontent.com/42926679/47154672-964eaf80-d300-11e8-8460-ee7083cf63e6.png)
 
