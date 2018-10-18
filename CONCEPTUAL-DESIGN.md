@@ -56,3 +56,7 @@ List of identified functions
 |2.Movement|On the fixed track|Chain mechanism|Through handle rod in a fixed place|On wheels|
 |3.Detection|Number system|Bar code reader|QR scanner|Light sensor|
 |4.Medicine fetching|Robotic arm|FAMA drawn|Electromagnetic system|Hook system| 
+
+## Task 2.5.Ideate the solutions for the defined problem definations.
+
+### Concept 1.
