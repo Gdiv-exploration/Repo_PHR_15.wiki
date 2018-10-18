@@ -70,3 +70,14 @@ List of identified functions
 
 ### Concept 4.
 ![](https://user-images.githubusercontent.com/42926679/47154951-56d49300-d301-11e8-9109-21f20c711988.png)
+
+## Task 2.6.Concept selection.
+
+# 2.6.1 Assign weightage to each of the objectives.
+
+|Objectives|Weightage|
+|Safety|9|
+|Affordable|8|
+|Portable|7|
+|User friendly|5|
+|Cost|6|    
