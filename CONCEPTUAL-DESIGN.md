@@ -7,6 +7,9 @@ List of identified functions
 5. Display the cost of medicine
 
 ### 2.1 Use case diagrams
+
+
+
 ### 2.1 List the associated with each of the functions as indicated in the use case diagram
 |Function1|
 |---| 
