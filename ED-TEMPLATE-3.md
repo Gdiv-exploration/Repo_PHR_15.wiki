@@ -14,3 +14,6 @@
 # 3.4. **Create a geometrical layout**
 
 ![](https://user-images.githubusercontent.com/42933076/47206779-1fb8bd00-d3a7-11e8-94b3-5f6deb3b1241.png)
+
+# Step 2:Clustering of associated function and sub function into module checker.
+
