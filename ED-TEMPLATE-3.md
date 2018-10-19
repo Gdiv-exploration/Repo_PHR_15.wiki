@@ -6,4 +6,11 @@
 
 ![](https://user-images.githubusercontent.com/42933076/47208123-9c996600-d3aa-11e8-9983-f812399f5f71.png)
 
+# 3.3. **Identify the interactions between modules**
+
+|Here interaction between the moveable cart and robotic arm/device, interaction between servo motors,linkages ,aurdino board and device.|
+|---|
+
+# 3.4. **Create a geometrical layout**
+
 ![](https://user-images.githubusercontent.com/42933076/47206779-1fb8bd00-d3a7-11e8-94b3-5f6deb3b1241.png)
