@@ -17,3 +17,7 @@
 
 # Step 2:Clustering of associated function and sub function into module checker.
 
+![](https://user-images.githubusercontent.com/42933076/47209795-e08e6a00-d3ae-11e8-9fee-7846dbc28788.png)
+
+**Component Hierachy**
+
