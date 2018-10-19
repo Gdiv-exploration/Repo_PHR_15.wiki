@@ -21,3 +21,8 @@
 
 **Component Hierachy**
 
+![](https://user-images.githubusercontent.com/42933076/47210619-103e7180-d3b1-11e8-88b7-fa69e06f841b.png)
+
+**Functions Structures**
+
+
