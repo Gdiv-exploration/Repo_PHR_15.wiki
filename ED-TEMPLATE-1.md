@@ -69,14 +69,14 @@
 
 |1.3 Identify constraints|
 |---|
-|1. Cost of device should not exceed 4500 .|
+|1. Cost of device should not exceed 5000 .|
 |2. The size of device should not exceed more than 30*40 cm sq.|
-|3.Weight of device should not exceed more than 2kg.|
-|4.The device should work 10 hours continuesly.|
+|3.Weight of device should not exceed more than 4 kg.|
+|4.The device should work 5 hours continuesly.|
 
 |Problem definition version1.2|
 |---|
-|Design a device which helps in bringing the medicine from rack to billing section which is safe ,affordable ,easy to operate and it should be portable device cost should not exceed more than 4500.Weight of device should not exceed 2kg and size should not exceed more than 30*40 sq cm and it should work continues for 10 hrs a day.|
+|Design a device which helps in bringing the medicine from rack to billing section which is safe ,affordable ,easy to operate and it should be portable device cost should not exceed more than 5000.Weight of device should not exceed 4 kg and size should not exceed more than 30*40 sq cm and it should work continues for 10 hrs a day.|
 
 |1.2  Identify functions.|
 |---|
